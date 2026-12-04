@@ -1,0 +1,4 @@
+name: ProxySend
+main: local.proxysend.ProxySendPlugin
+version: 1.0.0
+author: you
